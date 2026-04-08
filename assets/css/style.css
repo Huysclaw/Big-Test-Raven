@@ -1,0 +1,461 @@
+/* ===== BASE ===== */
+/* ===== CSS VARIABLES ===== */
+:root {
+    --bg: #000000;
+    --surface: #6a0dad;
+    --accent: #a0522d;
+    --text: #ffffff;
+    --text-muted: #cccccc;
+}
+body {
+    background-color: #000000;
+    color: white;
+    font-family: sans-serif;
+    text-align: center;
+    padding-top: 50px;
+}
+
+body.light-theme {
+    background-color: #f0e6ff;
+    color: #1a001a;
+}
+
+h1 {
+    color: #a0522d;
+    font-size: 50px;
+}
+
+/* ===== HEADER ===== */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background-color: #6a0dad;
+    border-bottom: 3px solid #a0522d;
+}
+
+header h1 {
+    font-size: 24px;
+    color: #a0522d;
+}
+
+.ravenlogo {
+    width: 150px;
+    border-radius: 50%;
+    border: 3px solid #a0522d;
+    margin-bottom: 20px;
+}
+
+/* ===== BUTTONS (global) ===== */
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+    background-color: #a0522d;
+    color: white;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* ===== HERO ===== */
+#hero {
+    padding: 60px 20px;
+    font-size: 20px;
+}
+
+/* ===== COUNTER ===== */
+#counter-section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#counter-section h2 {
+    color: #a0522d;
+    margin-bottom: 30px;
+}
+
+.counter-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.counter-card {
+    background-color: #6a0dad;
+    border: 2px solid #a0522d;
+    border-radius: 10px;
+    padding: 30px 20px;
+}
+
+.counter {
+    font-size: 48px;
+    color: #a0522d;
+    margin: 0 0 10px 0;
+}
+
+.counter-card p {
+    color: #ccc;
+    font-size: 14px;
+}
+
+/* ===== TABS ===== */
+.tab-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 30px 0 0 0;
+}
+
+.tab-btn {
+    background-color: #6a0dad;
+    color: white;
+    border: 2px solid #a0522d;
+}
+
+.tab-btn.active {
+    background-color: #a0522d;
+    color: white;
+}
+
+.tab-content {
+    position: relative;
+    min-height: 300px;
+}
+
+.tab-panel {
+    display: none;
+    padding: 30px;
+    width: 100%;
+}
+
+.tab-panel.active {
+    display: block;
+}
+
+/* ===== VIDEO GRID ===== */
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.video-card {
+    background-color: #6a0dad;
+    border: 2px solid #a0522d;
+    border-radius: 10px;
+    padding: 15px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.video-card:hover {
+    transform: scale(1.05);
+}
+
+.video-thumb {
+    background-color: #1a001a;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+/* ===== CAROUSEL ===== */
+.carousel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+}
+
+.carousel-track {
+    width: 500px;
+    height: 250px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    border: 2px solid #a0522d;
+}
+
+.carousel-slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.carousel-slide.active {
+    display: flex;
+}
+
+.carousel-btn {
+    font-size: 40px;
+    background: none;
+    border: 2px solid #a0522d;
+    color: #a0522d;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    padding: 0;
+}
+
+.carousel-dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    background-color: #1a001a;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.dot.active {
+    background-color: #a0522d;
+}
+
+/* ===== ACCORDION ===== */
+#accordion-section {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+#accordion-section h2 {
+    color: #a0522d;
+    margin-bottom: 20px;
+}
+
+.accordion-item {
+    border: 2px solid #a0522d;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    overflow: hidden;
+}
+
+.accordion-btn {
+    width: 100%;
+    background-color: #6a0dad;
+    color: white;
+    padding: 15px 20px;
+    text-align: left;
+    font-size: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: none;
+    border-radius: 0;
+    margin: 0;
+}
+
+.accordion-btn:hover {
+    background-color: #1a001a;
+}
+
+.accordion-btn span {
+    font-size: 22px;
+    color: #a0522d;
+    transition: transform 0.3s;
+}
+
+.accordion-panel {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    background-color: #6a0dad;
+    padding: 0 20px;
+}
+
+.accordion-panel p {
+    padding: 15px 0;
+    color: #ccc;
+}
+
+.accordion-panel.open {
+    max-height: 200px;
+}
+
+.accordion-btn.open span {
+    transform: rotate(45deg);
+}
+
+/* ===== TABS SECTION ===== */
+#tabs-section {
+    margin-bottom: 0;
+    padding-bottom: 40px;
+}
+/* ===== FORM ===== */
+#form-section {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 0 20px 60px 20px;
+}
+
+#form-section h2 {
+    color: var(--accent);
+    margin-bottom: 30px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    font-size: 14px;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group textarea {
+    background-color: var(--surface);
+    border: 2px solid var(--accent);
+    border-radius: 6px;
+    padding: 12px;
+    color: var(--text);
+    font-size: 16px;
+    font-family: sans-serif;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--text);
+}
+
+/* Error messages — hidden by default */
+.error-msg {
+    color: #ff4d4d;
+    font-size: 13px;
+    margin-top: 5px;
+    display: none;
+}
+
+.error-msg.visible {
+    display: block;
+}
+
+/* Input turns red border when invalid */
+input.invalid,
+textarea.invalid {
+    border-color: #ff4d4d;
+}
+
+#submit-btn {
+    width: 100%;
+    padding: 15px;
+    font-size: 16px;
+    background-color: var(--accent);
+    margin-top: 0;
+}
+
+#submit-btn:hover {
+    opacity: 0.85;
+}
+
+/* Success message — hidden by default */
+#success-msg {
+    display: none;
+    color: #2ecc71;
+    margin-top: 15px;
+    font-size: 16px;
+}
+.carousel-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;  /* Fills the space without stretching */
+    border-radius: 8px;
+}
+.video-card iframe {
+    width: 100%;
+    height: 180px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+/* ===== LIVE DATA ===== */
+#live-section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#live-section h2 {
+    color: var(--accent);
+    margin-bottom: 30px;
+}
+
+.live-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.live-card {
+    background-color: var(--surface);
+    border: 2px solid var(--accent);
+    border-radius: 10px;
+    padding: 30px 20px;
+}
+
+.live-card h3 {
+    color: var(--accent);
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+#weather-temp {
+    font-size: 48px;
+    color: var(--accent);
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+#weather-location {
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+#weather-desc {
+    color: var(--text-muted);
+    font-size: 16px;
+    text-transform: capitalize;
+}
+
+#fact-text {
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    min-height: 80px;
+}
+
+#new-fact-btn {
+    background-color: var(--accent);
+    color: white;
+    margin-top: 0;
+}
